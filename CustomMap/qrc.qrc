@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>icon/a4ket-5xtr4.ico</file>
+        <file>icon/bx.ico</file>
+        <file>icon/fas.ico</file>
+        <file>icon/guiji.ico</file>
+        <file>icon/jieshu.ico</file>
+        <file>icon/kaishi.ico</file>
+        <file>icon/qingchu.ico</file>
+        <file>icon/qingchuguiji.ico</file>
+        <file>icon/shijian.ico</file>
+        <file>icon/shujuhuifang.ico</file>
+        <file>icon/time.ico</file>
+        <file>icon/wangluo.ico</file>
+        <file>icon/xinxixianshi.ico</file>
+        <file>icon/zanting.ico</file>
+        <file>icon/轮询.ico</file>
+    </qresource>
+</RCC>

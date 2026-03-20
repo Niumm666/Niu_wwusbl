@@ -1,0 +1,13 @@
+#ifndef MAPLIBGLOBAL_H
+#define MAPLIBGLOBAL_H
+
+#if defined(MAPLIB_EXPORT)
+#define MAPLIB_LIB_DECL Q_DECL_EXPORT
+#else
+#define MAPLIB_LIB_DECL Q_DECL_IMPORT
+#endif
+
+
+
+
+#endif // MAPLIBGLOBAL_H

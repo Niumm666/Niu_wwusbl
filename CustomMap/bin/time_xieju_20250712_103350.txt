@@ -1,0 +1,5 @@
+Timestamp: 0.338969
+6_Channel2: -291.375
+6_Channel1: -291.375
+6_Channel4: -73.425
+6_Channel3: -291.375
